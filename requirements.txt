@@ -1,6 +1,2 @@
-asgiref
-Django
-djangorestframework
-djoser
-pytz
-sqlparse
+streamlit==1.36.0
+Pillow>=10.3.0
